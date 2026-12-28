@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { FaGithub } from "react-icons/fa";
+import { FaGithub, FaPlay } from "react-icons/fa";
 import { projects } from "../data/projects";
 
 export default function ProjectChannel({ id }) {
@@ -18,6 +18,15 @@ export default function ProjectChannel({ id }) {
           ))}
 				</p>
 
+				{project.image && (
+				  <img
+				    src={project.image}
+				    alt={t(`channel.topics.${id}`)}
+				    loading="lazy"
+				    className="w-full aspect-video object-cover rounded-lg border border-line"
+				  />
+				)}
+
 				{project.pinned.map((key) => (
 					<article key={key} className="bg-card/40 border-l-2 border-lavender rounded-r-lg p-4">
 						<h3 className="font-mono text-xs text-lavender">
@@ -35,7 +44,26 @@ export default function ProjectChannel({ id }) {
 					rel="noopener noreferrer"
 					className="inline-flex items-center gap-2 bg-action text-white px-5 py-2.5 rounded-lg hover:bg-card transition-colors"
 				>
-					<FaGithub /> {t('projects.labels.repo')}
+					<div className="flex flex-wrap gap-3">
+					  {project.demo && (
+					    <a
+					      href={project.demo}
+					      target="_blank"
+					      rel="noopener noreferrer"
+					      className="inline-flex items-center gap-2 bg-action text-white px-5 py-2.5 rounded-lg hover:bg-card transition-colors"
+					    >
+					      <FaPlay /> {t('projects.labels.demo')}
+					    </a>
+					  )}
+					  <a
+					    href={project.repo}
+					    target="_blank"
+					    rel="noopener noreferrer"
+					    className="inline-flex items-center gap-2 border border-lavender text-lavender px-5 py-2.5 rounded-lg hover:bg-lavender/10 transition-colors"
+					  >
+					    <FaGithub /> {t('projects.labels.repo')}
+					  </a>
+					</div>
 				</a>
 						</div>
 

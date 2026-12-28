@@ -5,14 +5,15 @@ export const skillGroups = [
       { name: 'C', refs: ['common_core'] },
       { name: 'C++', refs: ['cpp_pool'] },
       { name: 'JavaScript', refs: ['ft_transcendence'] },
+      { name: 'TypeScript', refs: ['kids_app'] },
     ],
   },
   {
     id: 'frontend',
     items: [
-      { name: 'React', refs: ['ft_transcendence'] },
+      { name: 'React', refs: ['ft_transcendence', 'kids_app'] },
       { name: 'Tailwind', refs: ['ft_transcendence'] },
-      { name: 'Vite', refs: ['ft_transcendence'] },
+      { name: 'Vite', refs: ['ft_transcendence', 'kids_app'] },
     ],
   },
   {

@@ -33,7 +33,8 @@
       "ft_irc": "Multi-client messaging server in C++",
       "minishell": "A simplified Unix shell, inspired by bash",
       "cub3d": "A raycasting 3D engine, Wolfenstein 3D-style",
-      "inception": "A containerized web infrastructure with Docker"
+      "inception": "A containerized web infrastructure with Docker",
+      "kids_app": "An educational tablet app to learn to read"
     }
   },
 
@@ -69,14 +70,17 @@
     "labels": {
       "modes": "modes",
       "members": "Members",
-      "repo": "View the code on GitHub"
+      "repo": "View the code on GitHub",
+      "demo": "Try the app"
     },
     "pinnedTitles": {
       "overview": "The project",
       "role": "My role",
       "challenge": "The challenge",
       "tests": "Testing",
-      "learned": "What I took away"
+      "learned": "What I took away",
+      "idea": "The idea",
+      "next": "What's next"
     },
     "ft_transcendence": {
       "overview": "A collaborative project management web app, Trello-style. Users create an organization and several projects, then assign and track tasks on a board.",
@@ -101,6 +105,12 @@
     "inception": {
       "overview": "A complete web infrastructure split into several services, each running in its own Docker container: an NGINX server secured with TLS, a WordPress site and a MariaDB database, orchestrated with Docker Compose. Every image is built from my own Dockerfile, without any ready-made image.",
       "learned": "This was the project that challenged me the most: meticulous configuration, dense documentation, containers that refused to talk to each other, and errors that were hard to diagnose from inside a container. But it's also the one that taught me to read logs to understand why a container crashes, to write and read a docker-compose.yml file, and to understand why a project works on one machine but not on another. I reused these skills directly to run ft_transcendence with Docker."
+    },
+    "kids_app": {
+      "idea": "My little brother is learning to read and loves playing on his tablet. I wanted to build a game that really helps him make progress. He was my first tester.",
+      "overview": "An educational web app for tablets that helps children learn to read. About ten games are spread across islands on an adventure map (reading, writing, logic…), with a star mascot to guide the child and endless progression: new letters unlock as they give correct answers.",
+      "role": "Solo project, from idea to deployment: designing the games and the progression, with an interface built for a young child on a tablet. I developed it with Claude Code, an AI-assisted development tool I learned to use on this project.",
+      "next": "Changing the reading voice, letting players choose the difficulty before playing, and adding new games."
     }
   }
 }

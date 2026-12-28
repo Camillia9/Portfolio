@@ -33,7 +33,8 @@
       "ft_irc": "Serveur de messagerie multi-clients en C++",
       "minishell": "Un shell Unix simplifié, inspiré de bash",
       "cub3d": "Un moteur 3D par raycasting, façon Wolfenstein 3D",
-      "inception": "Une infrastructure web conteneurisée avec Docker"
+      "inception": "Une infrastructure web conteneurisée avec Docker",
+      "kids_app": "Une app éducative pour apprendre à lire, sur tablette"
     }
   },
 
@@ -69,14 +70,17 @@
     "labels": {
       "modes": "modes",
       "members": "Membres",
-      "repo": "Voir le code sur GitHub"
+      "repo": "Voir le code sur GitHub",
+      "demo": "Essayer l'app"
     },
     "pinnedTitles": {
       "overview": "Le projet",
       "role": "Mon rôle",
       "challenge": "Le défi",
       "tests": "Les tests",
-      "learned": "Ce que j'en retiens"
+      "learned": "Ce que j'en retiens",
+      "idea": "L'idée",
+      "next": "Prochaines étapes"
     },
     "ft_transcendence": {
       "overview": "Une application web de gestion de projet collaborative, dans l'esprit de Trello. On crée une organisation, plusieurs projets, et chacun répartit et suit ses tâches sur un tableau.",
@@ -101,6 +105,12 @@
     "inception": {
       "overview": "Une infrastructure web complète, découpée en plusieurs services qui tournent chacun dans leur propre conteneur Docker : un serveur NGINX sécurisé en TLS, un site WordPress et une base de données MariaDB, orchestrés avec Docker Compose. Chaque image est construite à partir de mon propre Dockerfile, sans image toute faite.",
       "learned": "C'est le projet qui m'a donné le plus de fil à retordre : une configuration minutieuse, une documentation dense, des conteneurs qui refusaient de communiquer entre eux et des erreurs difficiles à diagnostiquer à l'intérieur d'un conteneur. Mais c'est aussi celui qui m'a appris à lire les logs pour comprendre pourquoi un conteneur plante, à écrire et lire un docker-compose.yml, et à comprendre pourquoi un projet fonctionne sur une machine et pas sur une autre. Des compétences que j'ai directement réutilisées pour faire tourner ft_transcendence avec Docker."
+    },
+    "kids_app": {
+      "idea": "Mon petit frère apprend à lire et adore jouer sur sa tablette. J'ai voulu lui créer un jeu qui l'aide vraiment à progresser. Il a été mon premier testeur.",
+      "overview": "Une application web éducative pour tablette, qui aide les enfants à apprendre à lire. Une dizaine de jeux sont répartis en îles sur une carte d'aventure (lecture, écriture, logique…), avec une mascotte étoile pour guider l'enfant et une progression sans fin : de nouvelles lettres arrivent au fil des bonnes réponses.",
+      "role": "Projet solo, de l'idée à la mise en ligne : conception des jeux et de la progression, et une interface pensée pour un jeune enfant sur tablette. Je l'ai développé avec Claude Code, un outil de développement assisté par l'IA que j'ai appris à utiliser sur ce projet.",
+      "next": "Changer la voix de lecture, permettre de choisir la difficulté avant de jouer, et ajouter de nouveaux jeux."
     }
   }
 }

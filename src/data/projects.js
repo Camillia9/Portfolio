@@ -34,4 +34,13 @@ export const projects = {
     repo: 'https://github.com/Camillia9/inception',
     pinned: ['overview', 'learned'],
   },
+    kids_app: {
+    stack: ['React', 'TypeScript', 'Vite', 'Web Speech API'],
+    image: '/projects/kids_app.webp',
+    lead: null,
+    members: ['camillia'],
+    repo: 'https://github.com/Camillia9/AppKids',
+    demo: 'https://kidsapp-ebon.vercel.app/',
+    pinned: ['idea', 'overview', 'role', 'next'],
+  },
 }
